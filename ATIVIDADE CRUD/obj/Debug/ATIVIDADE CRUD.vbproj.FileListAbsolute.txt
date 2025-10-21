@@ -1,0 +1,14 @@
+C:\Users\TRATOR\source\repos\FATEC\aulas\prj_cadastro_3DSM\ATIVIDADE CRUD\obj\Debug\ATIVIDADE CRUD.vbproj.AssemblyReference.cache
+C:\Users\TRATOR\source\repos\FATEC\aulas\prj_cadastro_3DSM\ATIVIDADE CRUD\obj\Debug\ATIVIDADE_CRUD.login.resources
+C:\Users\TRATOR\source\repos\FATEC\aulas\prj_cadastro_3DSM\ATIVIDADE CRUD\obj\Debug\ATIVIDADE_CRUD.Resources.resources
+C:\Users\TRATOR\source\repos\FATEC\aulas\prj_cadastro_3DSM\ATIVIDADE CRUD\obj\Debug\ATIVIDADE CRUD.vbproj.GenerateResource.cache
+C:\Users\TRATOR\source\repos\FATEC\aulas\prj_cadastro_3DSM\ATIVIDADE CRUD\obj\Debug\ATIVIDADE CRUD.vbproj.CoreCompileInputs.cache
+C:\Users\TRATOR\source\repos\FATEC\aulas\prj_cadastro_3DSM\ATIVIDADE CRUD\bin\Debug\ATIVIDADE CRUD.exe.config
+C:\Users\TRATOR\source\repos\FATEC\aulas\prj_cadastro_3DSM\ATIVIDADE CRUD\bin\Debug\ATIVIDADE CRUD.exe
+C:\Users\TRATOR\source\repos\FATEC\aulas\prj_cadastro_3DSM\ATIVIDADE CRUD\bin\Debug\ATIVIDADE CRUD.pdb
+C:\Users\TRATOR\source\repos\FATEC\aulas\prj_cadastro_3DSM\ATIVIDADE CRUD\bin\Debug\ATIVIDADE CRUD.xml
+C:\Users\TRATOR\source\repos\FATEC\aulas\prj_cadastro_3DSM\ATIVIDADE CRUD\obj\Debug\ATIVIDADE CRUD.exe
+C:\Users\TRATOR\source\repos\FATEC\aulas\prj_cadastro_3DSM\ATIVIDADE CRUD\obj\Debug\ATIVIDADE CRUD.xml
+C:\Users\TRATOR\source\repos\FATEC\aulas\prj_cadastro_3DSM\ATIVIDADE CRUD\obj\Debug\ATIVIDADE CRUD.pdb
+C:\Users\TRATOR\source\repos\FATEC\aulas\prj_cadastro_3DSM\ATIVIDADE CRUD\obj\Debug\ATIVIDADE_CRUD.dataEditor.resources
+C:\Users\TRATOR\source\repos\FATEC\aulas\prj_cadastro_3DSM\ATIVIDADE CRUD\obj\Debug\ATIVIDADE_CRUD.usersList.resources
